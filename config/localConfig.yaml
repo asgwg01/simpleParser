@@ -1,0 +1,21 @@
+env: "local" # local, dev, env
+http_server:
+  addres: "0.0.0.0:8090"
+  timeout: 4s
+  idle_timeout: 60s
+
+storage:
+  storage_host: "localhost"
+  storage_port: "5432"
+  storage_db: "postgres"
+  storage_user: "postgres"
+  storage_password: "0000"
+
+proxy:
+  timeout: 30s
+  proxy_list:
+      #- "socks5://184.178.172.23:4145"
+      - "socks5://185.210.85.26:56981"
+      - "socks5://134.199.159.23:1080"
+      - "socks5://198.177.252.24:4145"
+      - "socks5://198.177.254.131:4145"

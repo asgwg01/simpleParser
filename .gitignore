@@ -1,0 +1,6 @@
+.bin/
+.volumes/
+.tmp/
+.vscode/
+simpleParser.log
+*.log
